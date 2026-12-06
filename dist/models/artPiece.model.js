@@ -11,13 +11,15 @@ const artPiecesSchema = new Schema({
         trim: true,
         required: true
     },
-    date: {
-        type: Date,
-        default: Date.now
+    year: {
+        type: Number,
+        trim: true,
+        required: true
     },
     artist: {
         type: String,
-        trim: true
+        trim: true,
+        required: true
     }
 });
 const ArtPieces = mongoose.model('ArtPieces', artPiecesSchema);

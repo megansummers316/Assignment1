@@ -3,7 +3,7 @@ import mongoose, {Schema} from "mongoose";
 interface IArtPieces {
     category: string; //painting/sculptures/pottery/crafts
     title: string; 
-    date: Date; 
+    year: number;
     artist: string;
 }
 
@@ -19,13 +19,15 @@ const artPiecesSchema = new Schema({
         trim: true,
         required: true
     },
-    date: {
-        type: Date,
-        default: Date.now
+    year: {
+        type: Number,
+        trim: true,
+        required: true
     },
     artist: {
         type: String,
-        trim: true
+        trim: true,
+        required: true
     }
 });
 
