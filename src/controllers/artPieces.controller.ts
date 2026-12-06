@@ -204,7 +204,6 @@ router.delete('/:id', async (req: Request, res: Response) => {
  *         description: Art Piece not found
  */
 router.post('/:id/artist', async (req: Request, res: Response) => {
-    console.log("artist route reached");
     try {
         const artPiece = await ArtPieces.findById(req.params.id); //find doc by id
 
